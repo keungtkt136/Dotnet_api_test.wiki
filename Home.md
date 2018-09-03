@@ -1,4 +1,4 @@
-# Welcome to the Qual IT Practical Exam Part 1
+# Welcome to the Qual IT Practical Exam Part 2
 
 ## Exam Part 2 - Brief
 
