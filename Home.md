@@ -6,8 +6,8 @@ Part 2 of the Practical Exam uses dotNET/Specflow/RESTSharp to evaluate your abi
 
 - Taking an existing automation framework and applying it to a new situation
 - Adding BDD / SpecFlow test to an existing framework
-- Experience with C# dotNET 
-- Experience with REST API testing  
+- Applying your experience with C# dotNET 
+- Applying your experience with REST API testing  
 - Using good practice approaches to test automation (e.g. code conventions, DAMP/DRY coding, etc)
 
 You should complete the list of tasks below. 
