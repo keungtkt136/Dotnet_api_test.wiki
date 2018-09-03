@@ -1,4 +1,6 @@
-# Exam Part 2 - Brief
+# Welcome to the Qual IT Practical Exam Part 1
+
+## Exam Part 2 - Brief
 
 Part 2 of the Practical Exam uses dotNET/Specflow/RESTSharp to evaluate your ability with the following:
 
