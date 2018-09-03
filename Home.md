@@ -1,19 +1,44 @@
-# Welcome!!
+# Exam Part 2 - Brief
 
-This example is designed to run by utilizing Restsharp to test any API. Execution require to be executed Visual studio, which is already installed with PC you are using. 
+Part 2 of the Practical Exam uses dotNET/Specflow/RESTSharp to evaluate your ability with the following:
 
-This project requires consist the components:
-* 	RestSharp for API testing
-* 	Use specflow cucumber framework to manage test cases
-* 	Google API is used with this example. API Key is given in the example
+- Taking an existing automation framework and applying it to a new situation
+- Adding BDD / SpecFlow test to an existing framework
+- Experience with C# dotNET 
+- Experience with REST API testing  
+- Using good practice approaches to test automation (e.g. code conventions, DAMP/DRY coding, etc)
+
+You should complete the list of tasks below. 
+You may confirm requirements or clarify your understanding with you exam facilitator (they won't give you the answers though).
+
 ## Tasks
-1.	Create a pull request from the git of your choice (VSTS Git or GitHub)
-2.	Execute the example ensure it runs smoothly.
-3.	Using the example to add the following scenario
--	Given I am using google map API
--	When I search for the closest petrol station from the same location in the example 
--	Then I should receive the name of the first result from the list of 20
-4.	Execute the modified and ensure an error free run
-5.	Commit the change 
-6.	Push changes back to Git.
 
+1. Fork & clone this repository (please use the supplied GitHub credentials)
+2. Execute the example to ensure it runs smoothly.
+3. Extend the framework by adding the following scenario (you may wish to reword):
+    - Given I am using Google Maps API
+    - When I search for the closest petrol station (from the same location in the example)
+    - Then I should receive the name (which is the same as the first result from the list of 20 in the
+      example)
+4. Execute the modified and ensure an error free run
+5. Commit the change as though you were working as part of a larger team
+6. Finally push changes back to Git
+7. Create a Pull Request for your changes back to this repository
+
+## About this Framework 
+
+This dotNET automation framework runs from inside Visual Studio.
+
+You will need to install the SpecFlow Visual Studio Extension to see and run the
+tests from the Test Explorer window
+
+## Framework pre-requisites 
+
+Don't worry about this if you are taking the exam, the VM supplied will meet these
+
+This project requires the following:
+
+- Visual Studio 2017 Community
+- Specflow VS extension (installed per user)
+- Git client (or use Visual Studio built-in GIT integration)
+- Google API Key (provided in framework)
