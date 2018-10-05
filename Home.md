@@ -1,8 +1,8 @@
 # Welcome to the Qual IT Practical Exam Part 2
 
-## Exam Part 2 - Brief
+## Exam Session 1 - Brief
 
-Part 2 of the Practical Exam uses dotNET/Specflow/RESTSharp to evaluate your ability with the following:
+Session 2 of the Practical Exam uses dotNET/Specflow/RESTSharp to evaluate your ability with the following:
 
 - Taking an existing automation framework and applying it to a new situation
 - Adding BDD / SpecFlow test to an existing framework
