@@ -2,7 +2,7 @@
 
 ## Exam Session 1 - Brief
 
-Session 2 of the Practical Exam uses dotNET/Specflow/RESTSharp to evaluate your ability with the following:
+Session 1 of the Practical Exam uses dotNET/Specflow/RESTSharp to evaluate your ability with the following:
 
 - Taking an existing automation framework and applying it to a new situation
 - Adding BDD / SpecFlow test to an existing framework
