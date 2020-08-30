@@ -15,17 +15,22 @@ You may confirm requirements or clarify your understanding with you assessment f
 
 ## Tasks
 
-1. Fork & clone this repository (please use the supplied GitHub credentials)
-2. Execute the example to ensure it runs smoothly.
-3. Extend the framework by adding the following scenario (you may wish to reword):
+1. Login to the VM **"DEV-EXAM"**
+2. Create a folder with your name in **"C:\EPP - Assessment 2020"**
+3. Fork & clone this repository (please use the supplied GitHub credentials).
+4. Clone the existing code from GitHub to the folder created in the step above. (But if you choose to work on workspace of your choice, <i><u>**ensure** 
+   </u></i> that you move all your work over to your folder <i>**after**</i> finishing the task)
+5. Fork & clone this repository (please use the supplied GitHub credentials)
+6. Execute the example to ensure it runs smoothly.
+7. Extend the framework by adding the following scenario (you may wish to reword):
     - Given I am using Google Maps API
     - When I search for the closest petrol station (from the same location in the example)
     - Then I should receive the name (which is the same as the first result from the list of 20 in the
       example)
-4. Execute the modified and ensure an error free run
-5. Commit the change as though you were working as part of a larger team
-6. Finally push changes back to Git
-7. Create a Pull Request for your changes back to this repository
+8. Execute the modified and ensure an error free run
+9. Commit the change as though you were working as part of a larger team
+10. Finally push changes back to Git
+11. Create a Pull Request for your changes back to this repository
 
 ## About this Framework 
 
